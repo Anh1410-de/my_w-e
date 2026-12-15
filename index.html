@@ -1,175 +1,207 @@
 
 <!DOCTYPE html>
 <html lang="ja">
-
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Happy Birthday My Love 💗</title>
 
-    <title>Vợ yêu ❤️</title>
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
 
-    <style>
-        * {
-            margin: 0;
-            padding: 0;
-            box-sizing: border-box;
-        }
+body {
+    min-height: 100vh;
+    font-family: Georgia, serif;
+    background: linear-gradient(135deg, #ffe0ec, #fff0f5, #fce4ec);
+    color: #9b4568;
+    text-align: center;
+    overflow-x: hidden;
+}
 
-        body {
-            min-height: 100vh;
-            background: linear-gradient(
-                135deg,
-                #ffe4ec,
-                #fff0f5,
-                #ffd6e7
-            );
+.container {
+    width: 90%;
+    max-width: 650px;
+    margin: 55px auto;
+    padding: 35px 25px;
+    background: rgba(255,255,255,0.75);
+    border: 2px solid white;
+    border-radius: 25px;
+    box-shadow: 0 10px 35px #d98ba955;
+}
 
-            font-family: Arial, sans-serif;
-            display: flex;
-            justify-content: center;
-            align-items: center;
-            overflow-x: hidden;
-            padding: 30px 15px;
-        }
+h1 {
+    font-size: clamp(30px, 7vw, 48px);
+    margin-bottom: 15px;
+    color: #d65c8b;
+}
 
-        .container {
-            background: white;
-            max-width: 650px;
-            width: 100%;
-            padding: 30px;
-            border-radius: 25px;
-            text-align: center;
+.subtitle {
+    font-size: 18px;
+    margin-bottom: 25px;
+}
 
-            box-shadow: 0 10px 40px rgba(255, 105, 150, 0.2);
+.photo {
+    width: 210px;
+    height: 210px;
+    object-fit: cover;
+    border-radius: 50%;
+    border: 6px solid white;
+    box-shadow: 0 5px 20px #d65c8b66;
+    margin: 10px 0 25px;
+}
 
-            position: relative;
-            z-index: 2;
-        }
+button {
+    display: block;
+    width: 85%;
+    max-width: 320px;
+    margin: 13px auto;
+    padding: 14px;
+    border: none;
+    border-radius: 30px;
+    background: #ed91b3;
+    color: white;
+    font-size: 16px;
+    cursor: pointer;
+    transition: 0.25s;
+    box-shadow: 0 4px 12px #d65c8b44;
+}
 
-        h1 {
-            color: #ff4f87;
-            font-size: 38px;
-            margin-bottom: 20px;
-        }
+button:hover {
+    background: #d65c8b;
+    transform: translateY(-3px);
+}
 
-        .photo {
-            width: 100%;
-            border-radius: 18px;
-            box-shadow: 0 5px 20px rgba(0,0,0,0.15);
-        }
+.message {
+    display: none;
+    background: #fff0f5;
+    border-radius: 18px;
+    padding: 20px;
+    margin: 20px auto;
+    line-height: 1.8;
+    animation: appear 0.5s ease;
+}
 
-        .message {
-            margin-top: 25px;
-            color: #e75480;
-            font-size: 19px;
-            line-height: 1.8;
-        }
+.message.show {
+    display: block;
+}
 
-        .heart {
-            font-size: 35px;
-            margin-top: 15px;
-            animation: heartbeat 1.2s infinite;
-        }
+@keyframes appear {
+    from { opacity: 0; transform: translateY(15px); }
+    to { opacity: 1; transform: translateY(0); }
+}
 
-        @keyframes heartbeat {
-            0%, 100% {
-                transform: scale(1);
-            }
+.heart {
+    position: fixed;
+    bottom: -30px;
+    animation: fly 6s linear forwards;
+    pointer-events: none;
+    z-index: 10;
+}
 
-            50% {
-                transform: scale(1.3);
-            }
-        }
+@keyframes fly {
+    to {
+        transform: translateY(-110vh) rotate(360deg);
+        opacity: 0;
+    }
+}
 
-        .floating-heart {
-            position: fixed;
-            bottom: -50px;
-            color: #ff4f87;
-            font-size: 25px;
-            animation: floatUp 6s linear infinite;
-            pointer-events: none;
-        }
-
-        @keyframes floatUp {
-            0% {
-                transform: translateY(0) rotate(0deg);
-                opacity: 0;
-            }
-
-            20% {
-                opacity: 1;
-            }
-
-            100% {
-                transform: translateY(-110vh) rotate(360deg);
-                opacity: 0;
-            }
-        }
-
-        @media (max-width: 500px) {
-            h1 {
-                font-size: 30px;
-            }
-
-            .container {
-                padding: 18px;
-            }
-        }
-    </style>
+.footer {
+    margin-top: 25px;
+    font-size: 14px;
+    color: #bd7894;
+}
+</style>
 </head>
 
 <body>
 
-    <div class="container">
+<div class="container">
 
-        <h1>Vợ yêu ❤️</h1>
+    <h1>Happy Birthday! 🎂</h1>
 
-        <img
-            src="冬の雪道を歩く恋人たち.png"
-            alt="Kỷ niệm mùa đông"
-            class="photo"
-        >
+    <p class="subtitle">
+        Hôm nay là ngày đặc biệt của một người đặc biệt 💗
+    </p>
 
-        <div class="message">
-            Cảm ơn vì đã xuất hiện trong cuộc sống của anh.
-            <br>
-            Mong rằng chúng ta sẽ có thật nhiều
-            kỷ niệm đẹp bên nhau.
-            <br>
-            Yêu em thật nhiều! 💗
-        </div>
+    <img src="冬の雪道を歩く恋人たち.png" class="photo" alt="Ảnh kỷ niệm">
 
-        <div class="heart">
-            ❤️ 💕 ❤️
-        </div>
+    <h2>Happy Birthday my girl 🌷</h2>
 
+    <p style="margin-top:12px;">
+        Hãy cùng mở những món quà nhỏ nhé!
+    </p>
+
+    <button onclick="showMessage('wish')">
+        💌 Mở lời chúc
+    </button>
+
+    <div class="message" id="wish">
+        愛ちゃんのお誕生日おめでとうございます。 💗
     </div>
 
-    <script>
-        function createHeart() {
-            const heart = document.createElement("div");
+    <button onclick="showMessage('gift')">
+        🎁 
+    </button>
 
-            heart.className = "floating-heart";
+    <div class="message" id="gift">
+        今日、一番特別な贈り物は、このメッセージです。
+        あなたは、この世のすべての素晴らしいものを受け取るにふさわしい人です。
+        ずっと幸せでいてね！ 🌸
+    </div>
 
-            const hearts = ["❤️", "💕", "💗", "💖", "💘"];
+    <button onclick="showMessage('dream')">
+        🌟 Điều ước dành cho em
+    </button>
 
-            heart.innerHTML =
-                hearts[Math.floor(Math.random() * hearts.length)];
+    <div class="message" id="dream">
+        愛ちゃんの夢がすべて叶いますように。
+        そして、毎日、嬉しい理由がたくさん見つかる日々でありますように。
+        Happy Birthday! 🎂
+    </div>
 
-            heart.style.left = Math.random() * 100 + "vw";
+    <button onclick="makeHearts()">
+        💕 Nhấn để nhận thật nhiều trái tim
+    </button>
 
-            heart.style.animationDuration =
-                (4 + Math.random() * 4) + "s";
+    <p class="footer">
+        Made with love 💗 | Happy Birthday
+    </p>
 
-            document.body.appendChild(heart);
+</div>
 
-            setTimeout(() => {
-                heart.remove();
-            }, 8000);
-        }
+<script>
+function showMessage(id) {
+    const box = document.getElementById(id);
+    box.classList.toggle("show");
+    if (box.classList.contains("show")) {
+        makeHearts();
+    }
+}
 
-        setInterval(createHeart, 500);
-    </script>
+function makeHearts() {
+    const symbols = ["💗", "💕", "💖", "🌸", "💝"];
+
+    for (let i = 0; i < 25; i++) {
+        const heart = document.createElement("div");
+        heart.className = "heart";
+        heart.innerHTML = symbols[
+            Math.floor(Math.random() * symbols.length)
+        ];
+
+        heart.style.left = Math.random() * 100 + "vw";
+        heart.style.fontSize = (18 + Math.random() * 20) + "px";
+        heart.style.animationDuration = (3 + Math.random() * 4) + "s";
+
+        document.body.appendChild(heart);
+
+        setTimeout(() => heart.remove(), 7000);
+    }
+}
+</script>
 
 </body>
 </html>
