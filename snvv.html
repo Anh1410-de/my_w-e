@@ -1,0 +1,207 @@
+
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Happy Birthday My Love 💗</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    min-height: 100vh;
+    font-family: Georgia, serif;
+    background: linear-gradient(135deg, #ffe0ec, #fff0f5, #fce4ec);
+    color: #9b4568;
+    text-align: center;
+    overflow-x: hidden;
+}
+
+.container {
+    width: 90%;
+    max-width: 650px;
+    margin: 55px auto;
+    padding: 35px 25px;
+    background: rgba(255,255,255,0.75);
+    border: 2px solid white;
+    border-radius: 25px;
+    box-shadow: 0 10px 35px #d98ba955;
+}
+
+h1 {
+    font-size: clamp(30px, 7vw, 48px);
+    margin-bottom: 15px;
+    color: #d65c8b;
+}
+
+.subtitle {
+    font-size: 18px;
+    margin-bottom: 25px;
+}
+
+.photo {
+    width: 210px;
+    height: 210px;
+    object-fit: cover;
+    border-radius: 50%;
+    border: 6px solid white;
+    box-shadow: 0 5px 20px #d65c8b66;
+    margin: 10px 0 25px;
+}
+
+button {
+    display: block;
+    width: 85%;
+    max-width: 320px;
+    margin: 13px auto;
+    padding: 14px;
+    border: none;
+    border-radius: 30px;
+    background: #ed91b3;
+    color: white;
+    font-size: 16px;
+    cursor: pointer;
+    transition: 0.25s;
+    box-shadow: 0 4px 12px #d65c8b44;
+}
+
+button:hover {
+    background: #d65c8b;
+    transform: translateY(-3px);
+}
+
+.message {
+    display: none;
+    background: #fff0f5;
+    border-radius: 18px;
+    padding: 20px;
+    margin: 20px auto;
+    line-height: 1.8;
+    animation: appear 0.5s ease;
+}
+
+.message.show {
+    display: block;
+}
+
+@keyframes appear {
+    from { opacity: 0; transform: translateY(15px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+.heart {
+    position: fixed;
+    bottom: -30px;
+    animation: fly 6s linear forwards;
+    pointer-events: none;
+    z-index: 10;
+}
+
+@keyframes fly {
+    to {
+        transform: translateY(-110vh) rotate(360deg);
+        opacity: 0;
+    }
+}
+
+.footer {
+    margin-top: 25px;
+    font-size: 14px;
+    color: #bd7894;
+}
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+    <h1>Happy Birthday! 🎂</h1>
+
+    <p class="subtitle">
+        Hôm nay là ngày đặc biệt của một người đặc biệt 💗
+    </p>
+
+    <img src="冬の雪道を歩く恋人たち.png" class="photo" alt="Ảnh kỷ niệm">
+
+    <h2>Happy Birthday my girl 🌷</h2>
+
+    <p style="margin-top:12px;">
+        Hãy cùng mở những món quà nhỏ nhé!
+    </p>
+
+    <button onclick="showMessage('wish')">
+        💌 Mở lời chúc
+    </button>
+
+    <div class="message" id="wish">
+        愛ちゃんのお誕生日おめでとうございます。 💗
+    </div>
+
+    <button onclick="showMessage('gift')">
+        🎁 
+    </button>
+
+    <div class="message" id="gift">
+        今日、一番特別な贈り物は、このメッセージです。
+        あなたは、この世のすべての素晴らしいものを受け取るにふさわしい人です。
+        ずっと幸せでいてね！ 🌸
+    </div>
+
+    <button onclick="showMessage('dream')">
+        🌟 Điều ước dành cho em
+    </button>
+
+    <div class="message" id="dream">
+        愛ちゃんの夢がすべて叶いますように。
+        そして、毎日、嬉しい理由がたくさん見つかる日々でありますように。
+        Happy Birthday! 🎂
+    </div>
+
+    <button onclick="makeHearts()">
+        💕 Nhấn để nhận thật nhiều trái tim
+    </button>
+
+    <p class="footer">
+        Made with love 💗 | Happy Birthday
+    </p>
+
+</div>
+
+<script>
+function showMessage(id) {
+    const box = document.getElementById(id);
+    box.classList.toggle("show");
+    if (box.classList.contains("show")) {
+        makeHearts();
+    }
+}
+
+function makeHearts() {
+    const symbols = ["💗", "💕", "💖", "🌸", "💝"];
+
+    for (let i = 0; i < 25; i++) {
+        const heart = document.createElement("div");
+        heart.className = "heart";
+        heart.innerHTML = symbols[
+            Math.floor(Math.random() * symbols.length)
+        ];
+
+        heart.style.left = Math.random() * 100 + "vw";
+        heart.style.fontSize = (18 + Math.random() * 20) + "px";
+        heart.style.animationDuration = (3 + Math.random() * 4) + "s";
+
+        document.body.appendChild(heart);
+
+        setTimeout(() => heart.remove(), 7000);
+    }
+}
+</script>
+
+</body>
+</html>
